@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Prompt:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Prompt", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-primary-red: #D90429;
+  --color-accent-pink: #FFE5E8;
+  --color-medical-surface: #F8F9FA;
+  --color-medical-text: #1F2937;
+}
+
+/* High Density Design Utilities */
+.hd-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.03), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dark .hd-card {
+  background-color: #0f172a; /* Slate-900 */
+  border-color: rgba(51, 65, 85, 0.6); /* Slate-700 */
+  box-shadow: none;
+}
+
+.hd-card:hover {
+  border-color: rgba(217, 4, 41, 0.3);
+  box-shadow: 0 4px 12px -2px rgba(217, 4, 41, 0.05);
+}
+.dark .hd-card:hover {
+  border-color: rgba(217, 4, 41, 0.4);
+}
+
+.hd-glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 232, 240, 0.6);
+}
+.dark .hd-glass {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(51, 65, 85, 0.5);
+}
+
+.active-sidebar-item {
+  background-color: #FFE5E8;
+  border-left: 3px solid #D90429;
+  color: #D90429 !important;
+}
+.dark .active-sidebar-item {
+  background-color: rgba(217, 4, 41, 0.15);
+  border-left: 3px solid #D90429;
+  color: #FFE5E8 !important;
+}
+
+/* Custom modern scrollbar rules */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.25);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.45);
+}
+
+/* Custom text utility sizes */
+.text-2xs {
+  font-size: 0.65rem;
+}
+.text-3xs {
+  font-size: 0.55rem;
+}
+
